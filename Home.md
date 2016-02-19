@@ -1,4 +1,4 @@
-Welcome to the nmapalyzer wiki!
+#Welcome to the nmapalyzer wiki!
 
 ##Requirements
 Nmapalyzer runs on Linux
